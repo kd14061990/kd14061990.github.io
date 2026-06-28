@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Phalla Book Shop">
+  <defs>
+    <linearGradient id="logo-bg" x1="8" y1="8" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="45%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="logo-shine" x1="60" y1="12" x2="60" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="page-left" x1="32" y1="34" x2="58" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <linearGradient id="page-right" x1="62" y1="34" x2="88" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="60" y1="22" x2="60" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="120" height="120" rx="28" fill="url(#logo-bg)"/>
+  <ellipse cx="60" cy="38" rx="42" ry="28" fill="url(#logo-shine)"/>
+
+  <!-- Bookmark ribbon -->
+  <path d="M60 18 L68 28 V44 L60 38 L52 44 V28 Z" fill="url(#ribbon)"/>
+  <path d="M60 18 L68 28 V44 L60 38 L52 44 V28 Z" fill="#ffffff" fill-opacity="0.12"/>
+
+  <!-- Open book -->
+  <g>
+    <!-- Left page -->
+    <path d="M30 40 C30 34 34 32 40 32 H58 V86 C46 84 36 82 32 78 C30 76 30 72 30 68 Z" fill="url(#page-left)"/>
+    <!-- Right page -->
+    <path d="M90 40 C90 34 86 32 80 32 H62 V86 C74 84 84 82 88 78 C90 76 90 72 90 68 Z" fill="url(#page-right)"/>
+    <!-- Spine shadow -->
+    <path d="M58 32 V86" stroke="#1d4ed8" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/>
+    <!-- Page curl hint -->
+    <path d="M34 48 H52 M34 56 H50 M34 64 H46" stroke="#2563eb" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+    <path d="M68 48 H86 M70 56 H86 M72 64 H86" stroke="#2563eb" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+  </g>
+
+  <!-- Shop accent badge -->
+  <circle cx="88" cy="88" r="16" fill="#ffffff"/>
+  <circle cx="88" cy="88" r="16" fill="#2563eb" fill-opacity="0.08"/>
+  <path d="M82 88 H94 M88 82 V94" stroke="#1d4ed8" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
