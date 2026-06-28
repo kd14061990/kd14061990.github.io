@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ជំនួញ និងទុរកិច្ច - Phalla Book Shop">
+  <title>ជំនួញ និងទុរកិច្ច Archives - Phalla Book Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css?family=Siemreap:400|Hanuman&subset=khmer&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Preahvihear&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <a href="tel:093824844" class="top-bar__link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        093 824 844
+      </a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-main">
+        <a href="index.html" class="logo">
+          <img src="assets/logo.svg" alt="Phalla Book Shop" class="logo__icon">
+          <div class="logo__text">
+            <span class="logo__brand">Phalla Book Shop</span>
+            <span class="logo__tagline">The best online book store</span>
+          </div>
+        </a>
+        <form class="search-form" action="#" method="get" role="search">
+          <div class="search-form__input-wrap">
+            <svg class="search-form__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+            <input type="search" class="search-form__input" name="q" placeholder="ស្វែងរកសៀវភៅ..." aria-label="Search for books">
+          </div>
+          <span class="search-form__divider" aria-hidden="true"></span>
+          <div class="search-form__select-wrap search-dropdown custom-dropdown" data-dropdown-header="ជ្រើសរើសប្រភេទសៀវភៅ">
+            <svg class="search-form__filter-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+            <select class="search-form__select search-dropdown__native" name="category" aria-label="Book category">
+              <option value="">ប្រភេទសៀវភៅ</option>
+              <option selected>ជំនួញ និងទុរកិច្ច</option>
+              <option>ផ្នត់គំនិតជាជីវកម្ម</option>
+              <option>ភាពជាអ្នកដឹកនាំ</option>
+              <option>ចំណេះដឹងទូទៅ</option>
+            </select>
+          </div>
+          <button type="submit" class="search-form__btn" aria-label="Search">
+            <span class="search-form__btn-label">ស្វែងរក</span>
+            <svg class="search-form__btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          </button>
+        </form>
+        <div class="header-actions">
+          <button type="button" class="header-actions__btn mobile-menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="main-nav">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+          </button>
+        </div>
+      </div>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul class="main-nav__list">
+          <li><a href="index.html" class="main-nav__link">ទំព័រដើម</a></li>
+          <li><a href="category.html" class="main-nav__link main-nav__link--active">ប្រភេទសៀវភៅ</a></li>
+          <li><a href="#" class="main-nav__link">គ្រឹះស្ថានបោះពុម្ភ</a></li>
+          <li><a href="#" class="main-nav__link">សៀវភៅទាំងអស់</a></li>
+          <li><a href="#" class="main-nav__link">ទូរសៀវភៅ</a></li>
+          <li><a href="#" class="main-nav__link">អំពីយើង</a></li>
+          <li><a href="#" class="main-nav__link">ទំនាក់ទំនង</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="mobile-nav-backdrop" aria-hidden="true"></div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol class="breadcrumb__list">
+        <li class="breadcrumb__item">
+          <a href="index.html" class="breadcrumb__link">
+            <svg class="breadcrumb__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10.5L12 4l9 6.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z"/></svg>
+            <span>Home</span>
+          </a>
+        </li>
+        <li class="breadcrumb__item breadcrumb__item--current" aria-current="page">
+          <span class="breadcrumb__current">ជំនួញ និងទុរកិច្ច</span>
+        </li>
+      </ol>
+    </nav>
+
+    <header class="page-header">
+      <h1 class="page-header__title">ជំនួញ និងទុរកិច្ច</h1>
+    </header>
+
+    <div class="page-layout page-layout--shop">
+      <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="shop-sidebar">
+        <span class="sidebar-toggle__label">តម្រង និងប្រភេទសៀវភៅ</span>
+        <svg class="sidebar-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <aside class="shop-sidebar" id="shop-sidebar">
+        <nav class="category-menu" aria-label="Book categories">
+          <div class="category-menu__header">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+            ប្រភេទសៀវភៅ
+          </div>
+          <ul class="category-menu__list">
+            <li class="category-menu__item"><a href="category.html" class="category-menu__link category-menu__link--active">ជំនួញ និងទុរកិច្ច <span class="category-menu__count">578</span></a></li>
+            <li class="category-menu__item"><a href="#" class="category-menu__link">កំណាព្យ <span class="category-menu__count">57</span></a></li>
+            <li class="category-menu__item"><a href="#" class="category-menu__link">ចំណេះដឹងទូទៅ <span class="category-menu__count">1,241</span></a></li>
+            <li class="category-menu__item"><a href="#" class="category-menu__link">ចិត្តវិទ្យា <span class="category-menu__count">751</span></a></li>
+            <li class="category-menu__item"><a href="#" class="category-menu__link">ទស្សនវិជ្ជា <span class="category-menu__count">507</span></a></li>
+            <li class="category-menu__item"><a href="#" class="category-menu__link">បុគ្គលល្បីៗ <span class="category-menu__count">428</span></a></li>
+            <li class="category-menu__item"><a href="#" class="category-menu__link">ប្រលោមលោក <span class="category-menu__count">116</span></a></li>
+            <li class="category-menu__item"><a href="#" class="category-menu__link">ប្រវត្តិសាស្ត្រ <span class="category-menu__count">239</span></a></li>
+            <li class="category-menu__item"><a href="#" class="category-menu__link">ផ្នត់គំនិតជាជីវកម្ម <span class="category-menu__count">687</span></a></li>
+            <li class="category-menu__item"><a href="#" class="category-menu__link">ភាពជាអ្នកដឹកនាំ <span class="category-menu__count">1,104</span></a></li>
+            <li class="category-menu__item"><a href="#" class="category-menu__link">យុទ្ធសាស្ត្រ <span class="category-menu__count">916</span></a></li>
+          </ul>
+        </nav>
+
+        <div class="widget">
+          <h3 class="widget__title">តម្លៃសៀវភៅ</h3>
+          <div class="widget__body">
+            <div class="widget-price__inputs">
+              <input type="number" class="widget-price__input" placeholder="Min price" aria-label="Min price">
+              <input type="number" class="widget-price__input" placeholder="Max price" aria-label="Max price">
+            </div>
+            <button type="button" class="widget-price__btn">Filter</button>
+            <p class="widget-price__range">Price: 130៛ — 120,000៛</p>
+          </div>
+        </div>
+
+        <div class="sidebar-banner">
+          <img src="https://khbookshop.com/wp-content/uploads/2024/01/x61-1-min.png" alt="Promotion">
+        </div>
+
+        <div class="widget">
+          <h3 class="widget__title">សៀវភៅថ្មីៗ</h3>
+          <div class="widget__body">
+            <div class="widget-products__item">
+              <a href="product.html" class="widget-products__thumb"><img src="https://khbookshop.com/wp-content/uploads/2025/12/Untitled-13.jpg" alt=""></a>
+              <div class="widget-products__info">
+                <a href="#" class="widget-products__title">បទបញ្ញត្តិទាំង 48 ប្រកា រដើម្បីកសាងអំណាច</a>
+                <span class="widget-products__price">37,000.00 ៛</span>
+              </div>
+            </div>
+            <div class="widget-products__item">
+              <a href="#" class="widget-products__thumb"><img src="https://khbookshop.com/wp-content/uploads/2025/12/Untitled-12.jpg" alt=""></a>
+              <div class="widget-products__info">
+                <a href="#" class="widget-products__title">48 ច្បាប់នៃអំណាច</a>
+                <span class="widget-products__price">20,000.00 ៛</span>
+              </div>
+            </div>
+            <div class="widget-products__item">
+              <a href="#" class="widget-products__thumb"><img src="https://khbookshop.com/wp-content/uploads/2025/12/Untitled-11.jpg" alt=""></a>
+              <div class="widget-products__info">
+                <a href="#" class="widget-products__title">អារម្មណ៏ល្អ ជីវិតស្រស់ស្រាយ</a>
+                <span class="widget-products__price">30,000.00 ៛</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <div class="shop-content">
+        <div class="shop-toolbar">
+          <p class="shop-toolbar__count">
+            បង្ហាញ <strong>1–25</strong> ក្នុងចំណោម <strong>578</strong> លទ្ធផល
+          </p>
+          <div class="shop-toolbar__sort-wrap">
+            <span id="shop-sort-label" class="shop-toolbar__sort-label">
+              <svg class="shop-toolbar__sort-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+              <span>លំដាប់បង្ហាញ</span>
+            </span>
+            <div class="shop-toolbar__select-wrap shop-sort-dropdown custom-dropdown" data-dropdown-header="ជ្រើសរើសលំដាប់">
+              <select id="shop-sort" class="shop-sort-dropdown__native shop-toolbar__sort" name="orderby" aria-labelledby="shop-sort-label">
+                <option value="menu_order">លំដាប់ដើម</option>
+                <option value="popularity" selected>ពេញនិយមបំផុត</option>
+                <option value="date">ថ្មីបំផុត</option>
+                <option value="price">តម្លៃទាប → ខ្ពស់</option>
+                <option value="price-desc">តម្លៃខ្ពស់ → ទាប</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-grid product-grid--shop">
+          <article class="product-card">
+            <a href="product.html" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="https://khbookshop.com/wp-content/uploads/2019/09/978-999-63-09-84-7_f43c3096-500x500-300x300.jpg" alt="ឲ្យ" class="product-card__image" loading="lazy">
+                <span class="product-card__overlay" aria-hidden="true">មើលលម្អិត</span>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">"ឲ្យ"</h3>
+                <span class="product-card__price">12,000.00 ៛</span>
+              </div>
+            </a>
+          </article>
+          <article class="product-card">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="https://khbookshop.com/wp-content/uploads/2020/02/%E1%9F%A1%E1%9F%A0%E1%9F%A0-%E1%9E%82%E1%9F%86%E1%9E%93%E1%9E%B7%E1%9E%8F%E1%9E%93%E1%9F%83%E1%9E%97%E1%9E%B6%E1%9E%96%E1%9E%87%E1%9F%84%E1%9E%82%E1%9E%87%E1%9F%90%E1%9E%99-300x300.jpg" alt="១០០ គំនិតនៃភាពជោគជ័យ" class="product-card__image" loading="lazy">
+                <span class="product-card__overlay" aria-hidden="true">មើលលម្អិត</span>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">១០០ គំនិតនៃភាពជោគជ័យ</h3>
+                <span class="product-card__price">20,000.00 ៛</span>
+              </div>
+            </a>
+          </article>
+          <article class="product-card">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="https://khbookshop.com/wp-content/uploads/2019/05/%E1%9F%A1%E1%9F%A0%E1%9F%A0-%E1%9E%82%E1%9F%86%E1%9E%93%E1%9E%B7%E1%9E%8F-%E1%9E%99%E1%9E%80%E1%9E%88%E1%9F%92%E1%9E%93%E1%9F%87%E1%9E%97%E1%9E%B6%E1%9E%96%E1%9E%80%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%80%E1%9F%92%E1%9E%9A-300x300.jpg" alt="១០០ គំនិតយកឈ្នះភាពក្រីក្រ" class="product-card__image" loading="lazy">
+                <span class="product-card__overlay" aria-hidden="true">មើលលម្អិត</span>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">១០០ គំនិតយកឈ្នះភាពក្រីក្រ</h3>
+                <span class="product-card__price">25,000.00 ៛</span>
+              </div>
+            </a>
+          </article>
+          <article class="product-card">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="https://khbookshop.com/wp-content/uploads/2022/12/100-%E1%9E%82%E1%9F%86%E1%9E%93%E1%9E%B7%E1%9E%8F%E1%9E%9F%E1%9E%98%E1%9F%92%E1%9E%9A%E1%9E%B6%E1%9E%94%E1%9F%8B%E1%9E%80%E1%9E%B6%E1%9E%9A%E1%9E%9B%E1%9E%80%E1%9F%8B-300x300.jpg" alt="១​០​០ គំនិត​សម្រាប់​ការ​លក់" class="product-card__image" loading="lazy">
+                <span class="product-card__overlay" aria-hidden="true">មើលលម្អិត</span>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">១​០​០ គំនិត​សម្រាប់​ការ​លក់</h3>
+                <span class="product-card__price">13,000.00 ៛</span>
+              </div>
+            </a>
+          </article>
+          <article class="product-card">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="https://khbookshop.com/wp-content/uploads/2023/01/431-300x300.jpg" alt="១០០គតិបណ្ឌិតដើម្បីទទួលបានជោគជ័យ" class="product-card__image" loading="lazy">
+                <span class="product-card__overlay" aria-hidden="true">មើលលម្អិត</span>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">១០០គតិបណ្ឌិតដើម្បីទទួលបានជោគជ័យ</h3>
+                <span class="product-card__price">11,000.00 ៛</span>
+              </div>
+            </a>
+          </article>
+          <article class="product-card">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="https://khbookshop.com/wp-content/uploads/2022/12/%E1%9F%A5%E1%9F%A1-300x300.jpg" alt="១០០រឿង ដែលគួរយល់ដឹងពីប្រទេសកម្ពុជា" class="product-card__image" loading="lazy">
+                <span class="product-card__overlay" aria-hidden="true">មើលលម្អិត</span>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">១០០រឿង ដែលគួរយល់ដឹងពីប្រទេសកម្ពុជា</h3>
+                <span class="product-card__price">11,000.00 ៛</span>
+              </div>
+            </a>
+          </article>
+          <article class="product-card">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="https://khbookshop.com/wp-content/uploads/2019/05/Untitled-5-1.jpg" alt="១០០រឿង ដែលគួរយល់ដឹងពីប្រទេសថៃ" class="product-card__image" loading="lazy">
+                <span class="product-card__overlay" aria-hidden="true">មើលលម្អិត</span>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">១០០រឿង ដែលគួរយល់ដឹងពីប្រទេសថៃ</h3>
+                <span class="product-card__price">13,000.00 ៛</span>
+              </div>
+            </a>
+          </article>
+          <article class="product-card">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="https://khbookshop.com/wp-content/uploads/2019/05/Untitled-8-1.jpg" alt="១០០រឿង ដែលគួរយល់ដឹងពីប្រទេសប្រ៊ុយណេ" class="product-card__image" loading="lazy">
+                <span class="product-card__overlay" aria-hidden="true">មើលលម្អិត</span>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">១០០រឿង ដែលគួរយល់ដឹងពីប្រទេសប្រ៊ុយណេ</h3>
+                <span class="product-card__price">12,500.00 ៛</span>
+              </div>
+            </a>
+          </article>
+          <article class="product-card">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="https://khbookshop.com/wp-content/uploads/2020/11/Untitled-14.jpg" alt="១០០រឿង ដែលគួរយល់ដឹងពីប្រទេសម៉ាឡេសុី" class="product-card__image" loading="lazy">
+                <span class="product-card__overlay" aria-hidden="true">មើលលម្អិត</span>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">១០០រឿង ដែលគួរយល់ដឹងពីប្រទេសម៉ាឡេសុី</h3>
+                <span class="product-card__price">13,000.00 ៛</span>
+              </div>
+            </a>
+          </article>
+          <article class="product-card">
+            <a href="#" class="product-card__link">
+              <div class="product-card__image-wrap">
+                <img src="https://khbookshop.com/wp-content/uploads/2019/05/Untitled-11-2.jpg" alt="១០០រឿង ដែលគួរយល់ដឹងពីប្រទេសសិង្ហបុរី" class="product-card__image" loading="lazy">
+                <span class="product-card__overlay" aria-hidden="true">មើលលម្អិត</span>
+              </div>
+              <div class="product-card__body">
+                <h3 class="product-card__title">១០០រឿង ដែលគួរយល់ដឹងពីប្រទេសសិង្ហបុរី</h3>
+                <span class="product-card__price">13,000.00 ៛</span>
+              </div>
+            </a>
+          </article>
+        </div>
+
+        <nav class="pagination" aria-label="Product pagination">
+          <a href="#" class="pagination__link pagination__link--active">1</a>
+          <a href="#" class="pagination__link">2</a>
+          <a href="#" class="pagination__link">3</a>
+          <span class="pagination__link pagination__link--dots">…</span>
+          <a href="#" class="pagination__link">24</a>
+        </nav>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="footer-brand">
+          <img src="assets/logo.svg" alt="" class="footer-brand__logo" width="52" height="52">
+          <div class="footer-brand__text">
+            <span class="footer-brand__name">Phalla Book Shop</span>
+            <span class="footer-brand__tagline">The best online book store in Cambodia</span>
+          </div>
+        </a>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4 class="footer-col__title">សេវាបម្រើអតិថិជន</h4>
+          <ul class="footer-col__list">
+            <li><a href="#" class="footer-col__link">អត្ថបទផ្សេងៗ</a></li>
+            <li><a href="#" class="footer-col__link">អំពីយើង</a></li>
+            <li><a href="#" class="footer-col__link">សំណួរ</a></li>
+            <li><a href="#" class="footer-col__link">លក្ខខណ្ឌ និងការអនុវត្ត</a></li>
+            <li><a href="#" class="footer-col__link">ទំនាក់ទំនង</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col__title">ព័ត៌មានសំខាន់ផ្សេងៗ</h4>
+          <ul class="footer-col__list">
+            <li><a href="#" class="footer-col__link">បញ្ជីសៀវភៅដែលអ្នកពេញចិត្ត</a></li>
+            <li><a href="#" class="footer-col__link">សៀវភៅទាំងអស់</a></li>
+            <li><a href="#" class="footer-col__link">ទូរសៀវភៅ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col__title">ទំនាក់ទំនង</h4>
+          <ul class="footer-col__list footer-col__list--contact">
+            <li class="footer-col__item">
+              <svg class="footer-col__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              <a href="tel:093824844" class="footer-col__link">093 824 844</a>
+            </li>
+            <li class="footer-col__item">
+              <svg class="footer-col__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+              <a href="mailto:info@phallabookshop.com" class="footer-col__link">info@phallabookshop.com</a>
+            </li>
+            <li class="footer-col__item">
+              <svg class="footer-col__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-4.5 7-11a7 7 0 10-14 0c0 6.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span class="footer-col__link footer-col__link--static">Phnom Penh, Cambodia</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-bottom__copy">&copy; 2026 <strong>Phalla Book Shop</strong> — The best online book store in Cambodia.</p>
+        <p class="footer-bottom__rights">All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/site.js"></script>
+</body>
+</html>
